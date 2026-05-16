@@ -1,0 +1,54 @@
+{
+  "project": "Sales and Customer Analysis for a Retail Store",
+  "group": "Group 1",
+  "generated": "2026-05-15 23:54:56",
+  "members": [
+    {
+      "name": "Yaya M Kamara",
+      "id": "10876",
+      "role": "Group Head"
+    },
+    {
+      "name": "Tommy C Carnbe",
+      "id": "7500",
+      "role": "Member"
+    },
+    {
+      "name": "Zipporah P Morgan",
+      "id": "9263",
+      "role": "Member"
+    },
+    {
+      "name": "Massa D Karngar",
+      "id": "9225",
+      "role": "Member"
+    },
+    {
+      "name": "Sunnyboy Sobe",
+      "id": "7441",
+      "role": "Member"
+    }
+  ],
+  "eda": {
+    "total_transactions": 10000,
+    "total_revenue": 5076535.31,
+    "avg_order_value": 434.85,
+    "unique_customers": 500,
+    "top_category": "Electronics",
+    "top_product": "Laptop"
+  },
+  "segmentation": {
+    "Champions": 45,
+    "Loyal Customers": 189,
+    "Potential Loyalists": 154,
+    "At-Risk Customers": 89,
+    "Lost Customers": 23
+  },
+  "yoy_growth": {
+    "2022": 1697196.11,
+    "2023": 1709918.84,
+    "2024": 1669420.36
+  },
+  "best_promotion": "None",
+  "worst_promotion": "Buy 1 Get 1"
+}
